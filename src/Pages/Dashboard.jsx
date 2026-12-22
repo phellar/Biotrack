@@ -1,9 +1,9 @@
 
 import DashboardWelcome from "../Components/DashboardWelcome";
-import StatCard from "../Components/StatCard";
+import StatCard from "../Components/Statcard";
 import AttendanceTable from "../Components/AttendanceTable";
 
-import { stats, employees } from "../data/mockData";
+import { stats, employees } from "../data/MockData";
 
 function Dashboard() {
   return (

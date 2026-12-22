@@ -1,6 +1,6 @@
 import { Outlet, useLocation } from "react-router-dom";
-import Sidebar from "../components/Sidebar";
-import Header from "../components/Header";
+import Sidebar from "../Components/Sidebar";
+import Header from "../Components/Header";
 
 const pages = {
   "/": ["Dashboard", "Overview of your attendance system"],
